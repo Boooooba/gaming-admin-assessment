@@ -1,0 +1,1084 @@
+{
+  "leaderboards": [
+    {
+      "id": "lb-1",
+      "title": "March Madness Points Race",
+      "description": "Earn points by playing eligible slots and table games throughout March.",
+      "startDate": "2026-03-01T00:00:00.000Z",
+      "endDate": "2026-03-31T23:59:59.000Z",
+      "status": "active",
+      "scoringType": "points",
+      "prizes": [
+        {
+          "id": "lbp-1-1",
+          "rank": 1,
+          "name": "Grand Champion Trophy",
+          "type": "coins",
+          "amount": 50000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-1-2",
+          "rank": 2,
+          "name": "Silver Medal",
+          "type": "coins",
+          "amount": 25000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-1-3",
+          "rank": 3,
+          "name": "Bronze Medal",
+          "type": "freeSpin",
+          "amount": 100,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-1-4",
+          "rank": 4,
+          "name": "Consolation Prize",
+          "type": "bonus",
+          "amount": 5000,
+          "imageUrl": ""
+        }
+      ],
+      "maxParticipants": 1000,
+      "createdAt": "2026-02-15T10:00:00.000Z",
+      "updatedAt": "2026-02-15T10:00:00.000Z"
+    },
+    {
+      "id": "lb-2",
+      "title": "Weekend Warriors Wager Cup",
+      "description": "Compete over two weekends by wagering on live casino tables.",
+      "startDate": "2026-03-15T00:00:00.000Z",
+      "endDate": "2026-03-16T23:59:59.000Z",
+      "status": "completed",
+      "scoringType": "wagered",
+      "prizes": [
+        {
+          "id": "lbp-2-2",
+          "rank": 1,
+          "name": "High Roller Bonus",
+          "type": "bonus",
+          "amount": 20000,
+          "imageUrl": ""
+        }
+      ],
+      "maxParticipants": 500,
+      "createdAt": "2026-03-01T09:00:00.000Z",
+      "updatedAt": "2026-03-28T13:52:11.884Z"
+    },
+    {
+      "id": "lb-3",
+      "title": "Slot Wins Championship",
+      "description": "Rack up the most wins on any slot machine to claim the top prize.",
+      "startDate": "2026-04-01T00:00:00.000Z",
+      "endDate": "2026-04-30T23:59:59.000Z",
+      "status": "draft",
+      "scoringType": "wins",
+      "prizes": [
+        {
+          "id": "lbp-3-1",
+          "rank": 1,
+          "name": "Top Winner Trophy",
+          "type": "freeSpin",
+          "amount": 500,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-3-2",
+          "rank": 2,
+          "name": "Runner Up Spins",
+          "type": "freeSpin",
+          "amount": 250,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-3-3",
+          "rank": 3,
+          "name": "Third Place Spins",
+          "type": "freeSpin",
+          "amount": 100,
+          "imageUrl": ""
+        }
+      ],
+      "maxParticipants": 2000,
+      "createdAt": "2026-03-20T14:00:00.000Z",
+      "updatedAt": "2026-03-20T14:00:00.000Z"
+    },
+    {
+      "id": "lb-4",
+      "title": "VIP Points Extravaganza",
+      "description": "Exclusive leaderboard for VIP players. Earn double points on featured games.",
+      "startDate": "2026-04-10T00:00:00.000Z",
+      "endDate": "2026-04-20T23:59:59.000Z",
+      "status": "draft",
+      "scoringType": "points",
+      "prizes": [
+        {
+          "id": "lbp-4-1",
+          "rank": 1,
+          "name": "VIP Grand Prize",
+          "type": "coins",
+          "amount": 200000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-4-2",
+          "rank": 2,
+          "name": "VIP Silver",
+          "type": "coins",
+          "amount": 100000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-4-3",
+          "rank": 3,
+          "name": "VIP Bronze",
+          "type": "coins",
+          "amount": 50000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-4-4",
+          "rank": 4,
+          "name": "VIP Participation",
+          "type": "bonus",
+          "amount": 10000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-4-5",
+          "rank": 5,
+          "name": "Consolation",
+          "type": "freeSpin",
+          "amount": 50,
+          "imageUrl": ""
+        }
+      ],
+      "maxParticipants": 50,
+      "createdAt": "2026-03-22T11:00:00.000Z",
+      "updatedAt": "2026-03-22T11:00:00.000Z"
+    },
+    {
+      "id": "lb-5",
+      "title": "February Frenzy",
+      "description": "February monthly competition — all games eligible.",
+      "startDate": "2026-02-01T00:00:00.000Z",
+      "endDate": "2026-02-28T23:59:59.000Z",
+      "status": "completed",
+      "scoringType": "points",
+      "prizes": [
+        {
+          "id": "lbp-5-1",
+          "rank": 1,
+          "name": "February Champion",
+          "type": "coins",
+          "amount": 30000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-5-2",
+          "rank": 2,
+          "name": "February Silver",
+          "type": "coins",
+          "amount": 15000,
+          "imageUrl": ""
+        }
+      ],
+      "maxParticipants": 750,
+      "createdAt": "2026-01-25T08:00:00.000Z",
+      "updatedAt": "2026-03-01T09:00:00.000Z"
+    },
+    {
+      "id": "lb-6",
+      "title": "Live Dealer Wins Race",
+      "description": "Win the most hands at live dealer tables over the weekend.",
+      "startDate": "2026-05-01T00:00:00.000Z",
+      "endDate": "2026-05-31T23:59:59.000Z",
+      "status": "draft",
+      "scoringType": "wins",
+      "prizes": [
+        {
+          "id": "lbp-6-1",
+          "rank": 1,
+          "name": "Dealer Slayer Prize",
+          "type": "coins",
+          "amount": 75000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-6-2",
+          "rank": 2,
+          "name": "Card Shark Award",
+          "type": "bonus",
+          "amount": 15000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-6-3",
+          "rank": 3,
+          "name": "Table Tiger",
+          "type": "freeSpin",
+          "amount": 200,
+          "imageUrl": ""
+        }
+      ],
+      "maxParticipants": 300,
+      "createdAt": "2026-03-25T10:00:00.000Z",
+      "updatedAt": "2026-03-29T17:20:05.765Z"
+    },
+    {
+      "id": "lb-7",
+      "title": "Sports Book Challenge",
+      "description": "Accumulate the most wagered amount on sports events.",
+      "startDate": "2026-03-20T00:00:00.000Z",
+      "endDate": "2026-04-05T23:59:59.000Z",
+      "status": "active",
+      "scoringType": "wagered",
+      "prizes": [
+        {
+          "id": "lbp-7-1",
+          "rank": 1,
+          "name": "Sports King",
+          "type": "coins",
+          "amount": 80000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-7-2",
+          "rank": 2,
+          "name": "Sports Queen",
+          "type": "coins",
+          "amount": 40000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-7-3",
+          "rank": 3,
+          "name": "MVP Bonus",
+          "type": "bonus",
+          "amount": 8000,
+          "imageUrl": ""
+        }
+      ],
+      "maxParticipants": 500,
+      "createdAt": "2026-03-10T10:00:00.000Z",
+      "updatedAt": "2026-03-10T10:00:00.000Z"
+    },
+    {
+      "id": "lb-8",
+      "title": "New Player Welcome Race",
+      "description": "First month competition exclusive to newly registered players.",
+      "startDate": "2026-03-01T00:00:00.000Z",
+      "endDate": "2026-03-31T23:59:59.000Z",
+      "status": "active",
+      "scoringType": "points",
+      "prizes": [
+        {
+          "id": "lbp-8-1",
+          "rank": 1,
+          "name": "Welcome Champion",
+          "type": "coins",
+          "amount": 10000,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-8-2",
+          "rank": 2,
+          "name": "Welcome Silver",
+          "type": "freeSpin",
+          "amount": 75,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-8-3",
+          "rank": 3,
+          "name": "Welcome Bronze",
+          "type": "freeSpin",
+          "amount": 25,
+          "imageUrl": ""
+        }
+      ],
+      "maxParticipants": 5000,
+      "createdAt": "2026-02-28T16:00:00.000Z",
+      "updatedAt": "2026-02-28T16:00:00.000Z"
+    },
+    {
+      "title": "test creat leaderboard",
+      "description": "test",
+      "startDate": "2026-03-22T20:00:00.000Z",
+      "endDate": "2026-03-25T20:00:00.000Z",
+      "status": "completed",
+      "scoringType": "points",
+      "prizes": [
+        {
+          "id": "lbp-1774539245842-0",
+          "rank": 1,
+          "name": "test name",
+          "type": "coins",
+          "amount": 0,
+          "imageUrl": ""
+        }
+      ],
+      "maxParticipants": 100,
+      "createdAt": "2026-03-26T15:34:05.842Z",
+      "updatedAt": "2026-03-29T17:24:08.221Z",
+      "id": "7vDQivf"
+    },
+    {
+      "title": "test lb create",
+      "description": "test",
+      "startDate": "2026-03-22T20:00:00.000Z",
+      "endDate": "2026-03-25T20:00:00.000Z",
+      "status": "active",
+      "scoringType": "points",
+      "prizes": [
+        {
+          "id": "lbp-1774539267175-0",
+          "rank": 1,
+          "name": "test",
+          "type": "coins",
+          "amount": 0,
+          "imageUrl": ""
+        }
+      ],
+      "maxParticipants": 100,
+      "createdAt": "2026-03-26T15:34:27.175Z",
+      "updatedAt": "2026-03-29T18:10:02.069Z",
+      "id": "D6QvNfl"
+    },
+    {
+      "title": "test lb create",
+      "description": "trst",
+      "startDate": "2026-03-24T20:00:00.000Z",
+      "endDate": "2026-03-25T20:00:00.000Z",
+      "status": "active",
+      "scoringType": "points",
+      "prizes": [
+        {
+          "id": "lbp-1774539289098-0",
+          "rank": 1,
+          "name": "test",
+          "type": "coins",
+          "amount": 0,
+          "imageUrl": ""
+        },
+        {
+          "id": "lbp-1774702072156-1",
+          "rank": 2,
+          "name": "test",
+          "type": "coins",
+          "amount": 0,
+          "imageUrl": ""
+        }
+      ],
+      "maxParticipants": 106,
+      "createdAt": "2026-03-26T15:34:49.098Z",
+      "updatedAt": "2026-03-29T18:10:02.067Z",
+      "id": "HaQH2-2"
+    }
+  ],
+  "raffles": [
+    {
+      "id": "rf-1",
+      "name": "Spring Mega Raffle",
+      "description": "Buy tickets for a chance to win amazing spring prizes! One grand prize winner takes home a fortune.",
+      "startDate": "2026-03-15T00:00:00.000Z",
+      "endDate": "2026-04-15T23:59:59.000Z",
+      "drawDate": "2026-04-17T18:00:00.000Z",
+      "status": "active",
+      "ticketPrice": 100,
+      "maxTicketsPerUser": 20,
+      "totalTicketLimit": 5000,
+      "prizes": [
+        {
+          "id": "rfp-1-1",
+          "name": "Grand Prize – 500,000 Coins",
+          "type": "coins",
+          "amount": 500000,
+          "quantity": 1,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-1-2",
+          "name": "Second Prize – 100,000 Coins",
+          "type": "coins",
+          "amount": 100000,
+          "quantity": 3,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-1-3",
+          "name": "Free Spins Pack",
+          "type": "freeSpin",
+          "amount": 100,
+          "quantity": 10,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-1-4",
+          "name": "Bonus Credit Pack",
+          "type": "bonus",
+          "amount": 10000,
+          "quantity": 20,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-03-01T10:00:00.000Z",
+      "updatedAt": "2026-03-01T10:00:00.000Z"
+    },
+    {
+      "id": "rf-2",
+      "name": "VIP Exclusive Draw",
+      "description": "Exclusive raffle for VIP tier members only. Limited tickets available.",
+      "startDate": "2026-03-20T00:00:00.000Z",
+      "endDate": "2026-03-28T23:59:59.000Z",
+      "drawDate": "2026-03-30T20:00:00.000Z",
+      "status": "drawn",
+      "ticketPrice": 500,
+      "maxTicketsPerUser": 5,
+      "totalTicketLimit": 200,
+      "prizes": [
+        {
+          "id": "rfp-2-1",
+          "name": "VIP Grand Prize",
+          "type": "coins",
+          "amount": 1000000,
+          "quantity": 1,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-2-2",
+          "name": "VIP Runner-Up",
+          "type": "coins",
+          "amount": 250000,
+          "quantity": 2,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-03-10T09:00:00.000Z",
+      "updatedAt": "2026-03-30T20:30:00.000Z"
+    },
+    {
+      "id": "rf-3",
+      "name": "Weekend Flash Raffle",
+      "description": "Quick weekend raffle — tickets sell out fast!",
+      "startDate": "2026-04-04T00:00:00.000Z",
+      "endDate": "2026-04-06T23:59:59.000Z",
+      "drawDate": "2026-04-07T12:00:00.000Z",
+      "status": "draft",
+      "ticketPrice": 50,
+      "maxTicketsPerUser": 10,
+      "totalTicketLimit": 1000,
+      "prizes": [
+        {
+          "id": "rfp-3-1",
+          "name": "Flash Prize Alpha",
+          "type": "coins",
+          "amount": 50000,
+          "quantity": 1,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-3-2",
+          "name": "Flash Prize Beta",
+          "type": "freeSpin",
+          "amount": 50,
+          "quantity": 5,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-03-25T11:00:00.000Z",
+      "updatedAt": "2026-03-25T11:00:00.000Z"
+    },
+    {
+      "id": "rf-4",
+      "name": "Unlimited Tickets Giveaway",
+      "description": "No ticket cap — buy as many as you want! The more you buy, the higher your chances.",
+      "startDate": "2026-04-10T00:00:00.000Z",
+      "endDate": "2026-04-25T23:59:59.000Z",
+      "drawDate": "2026-04-26T18:00:00.000Z",
+      "status": "draft",
+      "ticketPrice": 25,
+      "maxTicketsPerUser": 100,
+      "totalTicketLimit": null,
+      "prizes": [
+        {
+          "id": "rfp-4-1",
+          "name": "Jackpot Prize",
+          "type": "coins",
+          "amount": 250000,
+          "quantity": 1,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-4-2",
+          "name": "Bonus Bonanza",
+          "type": "bonus",
+          "amount": 25000,
+          "quantity": 5,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-4-3",
+          "name": "Spin Pack",
+          "type": "freeSpin",
+          "amount": 200,
+          "quantity": 10,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-03-20T14:00:00.000Z",
+      "updatedAt": "2026-03-20T14:00:00.000Z"
+    },
+    {
+      "id": "rf-5",
+      "name": "February Lucky Draw",
+      "description": "Valentine's themed raffle with special prizes.",
+      "startDate": "2026-02-10T00:00:00.000Z",
+      "endDate": "2026-02-14T23:59:59.000Z",
+      "drawDate": "2026-02-15T18:00:00.000Z",
+      "status": "drawn",
+      "ticketPrice": 75,
+      "maxTicketsPerUser": 15,
+      "totalTicketLimit": 2000,
+      "prizes": [
+        {
+          "id": "rfp-5-1",
+          "name": "Valentine Grand Prize",
+          "type": "coins",
+          "amount": 200000,
+          "quantity": 1,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-5-2",
+          "name": "Love Bonus Pack",
+          "type": "bonus",
+          "amount": 20000,
+          "quantity": 5,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-02-01T10:00:00.000Z",
+      "updatedAt": "2026-02-15T19:00:00.000Z"
+    },
+    {
+      "id": "rf-6",
+      "name": "Cancelled Summer Preview",
+      "description": "This raffle was cancelled due to a rule change.",
+      "startDate": "2026-05-01T00:00:00.000Z",
+      "endDate": "2026-05-15T23:59:59.000Z",
+      "drawDate": "2026-05-17T18:00:00.000Z",
+      "status": "cancelled",
+      "ticketPrice": 200,
+      "maxTicketsPerUser": 5,
+      "totalTicketLimit": 500,
+      "prizes": [
+        {
+          "id": "rfp-6-1",
+          "name": "Summer Grand Prize",
+          "type": "coins",
+          "amount": 300000,
+          "quantity": 1,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-03-15T10:00:00.000Z",
+      "updatedAt": "2026-03-18T10:00:00.000Z"
+    },
+    {
+      "id": "rf-7",
+      "name": "Loyalty Rewards Raffle",
+      "description": "Exclusive to loyalty program members. Tickets awarded automatically based on play.",
+      "startDate": "2026-03-01T00:00:00.000Z",
+      "endDate": "2026-03-31T23:59:59.000Z",
+      "drawDate": "2026-04-02T20:00:00.000Z",
+      "status": "active",
+      "ticketPrice": 1,
+      "maxTicketsPerUser": 500,
+      "totalTicketLimit": null,
+      "prizes": [
+        {
+          "id": "rfp-7-1",
+          "name": "Loyalty Champion",
+          "type": "coins",
+          "amount": 150000,
+          "quantity": 1,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-7-2",
+          "name": "Loyalty Silver",
+          "type": "coins",
+          "amount": 75000,
+          "quantity": 2,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-7-3",
+          "name": "Loyalty Bronze",
+          "type": "freeSpin",
+          "amount": 150,
+          "quantity": 5,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-02-20T10:00:00.000Z",
+      "updatedAt": "2026-02-20T10:00:00.000Z"
+    },
+    {
+      "id": "rf-8",
+      "name": "Easter Egg Hunt Raffle",
+      "description": "Hidden prizes everywhere — your ticket might be a golden egg!",
+      "startDate": "2026-04-18T00:00:00.000Z",
+      "endDate": "2026-04-20T23:59:59.000Z",
+      "drawDate": "2026-04-21T12:00:00.000Z",
+      "status": "draft",
+      "ticketPrice": 150,
+      "maxTicketsPerUser": 8,
+      "totalTicketLimit": 3000,
+      "prizes": [
+        {
+          "id": "rfp-8-1",
+          "name": "Golden Egg – Jackpot",
+          "type": "coins",
+          "amount": 400000,
+          "quantity": 1,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-8-2",
+          "name": "Silver Egg",
+          "type": "coins",
+          "amount": 50000,
+          "quantity": 3,
+          "imageUrl": ""
+        },
+        {
+          "id": "rfp-8-3",
+          "name": "Chocolate Egg Bonus",
+          "type": "bonus",
+          "amount": 5000,
+          "quantity": 25,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-03-26T10:00:00.000Z",
+      "updatedAt": "2026-03-26T10:00:00.000Z"
+    },
+    {
+      "name": "test prize",
+      "description": "test",
+      "startDate": "2026-03-26T20:00:00.000Z",
+      "endDate": "2026-03-27T20:00:00.000Z",
+      "drawDate": "2026-03-28T20:00:00.000Z",
+      "status": "draft",
+      "ticketPrice": 100,
+      "maxTicketsPerUser": 10,
+      "prizes": [
+        {
+          "id": "rfp-1774700426302-0",
+          "name": "test prize",
+          "type": "coins",
+          "amount": 1,
+          "quantity": 1,
+          "imageUrl": "data:image/jpeg;base64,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vLVOH0lfx8S/PX6w1L9XagC7LPbxbJYf6mErVOK3ovU4jintbb5sV1DUDbHMP8pzh4jJYcmyxGorbtMLT2yDbl2tc1OVnGWJ8o/ytEPOwYuwOKjlT7Xbyj/KRRVB2Qyf+N9lPJ8ETqKx3tEKX0jh6ckTLbbyMLh+yy7vcsoxW9Fa/EMUd7b/ACWXSQN2GSU8h0TL+067v3QtsYJ81LJxSI/66/WU/hjtjA2IfQuHW5vJLu4EDkttcda9nPy6rLl8U9Ph0UsjB5LNXZsDmM2bUGXTVUj3BkQJc42AFySe5B6dq1od0Ed5TeR1i4bbHaLnfbhs7TawdNQUxcbkIOiporBBlsCC4glAQEEIIIQWnhBi1EV0HP6SoL5jag0r2kHgUFtzuKCzIUGJNZBrqo7ggnR2hKiQ4o8QPEEgoNpUaE0k0Z4pPaayX7QKDTVTK5m2No/7eAfwJsneWir55/XJHY0M+ACbG8tDW57c+3NENZKgxS5BW2ZBWJ0G+0Bq5VVZuxuGPfI67Wd35R7Pcg9S1f1cgpG9UY5CLOkI6x5NHqj/AHmg6KkpS43OxBv6SnsEGexqC6EEhBKAgICCEFJCC09qDFmhBQaav0cDuQaOopXN3XCDDkiBQYFXSPt1Sg5+bpmOzY7bwvdB0mhNcHQWDmbOIsUHV03lBgPpNI70F6XXijIzF+2xQed64aZglvgAHcg88rHINZMUFiKB8hwxsfI7g1rnnwCDo9E6hV02b2tp2cXkF1uTW3PjZB3eg9Q6SCzpAaiTi+3Rg8mD53QdfEzYGjIZC2QAQbKj0eTmUG6p6cBBmsagugIKkEoCAgICAghBSQgtuagx5IkGDUUYO5BqKrRW8ZINXNQvG66DFkj3OHiEFDWWyGQ4er9XZ7kFDqdh2xwn/JhH2WgoLEmjYT/hQ+Eo+D0GFPq3C/dh9nF/ESgsN1NpfW6V37YHwCDLp9VqFmynjd7V5PtEoNxTwNaMLGtYODWho8Agy4qdx2BBsKbRhO3+iDbU1CBuQbCKGyC+1iC60IKkEoCAgICAgICCEEEIKC1BadGgsvhQY0tIDuQYcujQdyDCl0M3h8kGO/Q3C6C2dDniUAaIdxKC4zQ54lBkR6GHBBmQ6MA3IM2KkA3IMlkKC82NBca1BWAgqQSgICAgICAgICAgiyCLIIIQUlqCgsQUGNBQYkFJhQR0CB0CCRCgqESCsRoKwxBWGoKgEE2QSglAQEBAQEBAQEBAQEBBCBZBFkEFqCMKCMKBgQMCBhQA1BUAgmyBZBNkEoCAgICAgICAgICAgICAgICAgiyBZAsgWQLIFkCyBZBKAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIP/9k="
+        }
+      ],
+      "totalTicketLimit": 10,
+      "createdAt": "2026-03-28T12:20:26.302Z",
+      "updatedAt": "2026-03-28T12:21:21.464Z",
+      "id": "fYXXZeu"
+    }
+  ],
+  "wheels": [
+    {
+      "id": "wh-1",
+      "name": "Daily Free Spin Wheel",
+      "description": "Log in every day and spin for free rewards. Limited to one spin per day.",
+      "status": "active",
+      "maxSpinsPerUser": 1,
+      "spinCost": 0,
+      "backgroundColor": "#1a1a2e",
+      "borderColor": "#e94560",
+      "segments": [
+        {
+          "id": "ws-1-1",
+          "label": "100 Coins",
+          "color": "#e94560",
+          "weight": 30,
+          "prizeType": "coins",
+          "prizeAmount": 100,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-1-2",
+          "label": "5 Free Spins",
+          "color": "#0f3460",
+          "weight": 20,
+          "prizeType": "freeSpin",
+          "prizeAmount": 5,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-1-3",
+          "label": "No Prize",
+          "color": "#16213e",
+          "weight": 30,
+          "prizeType": "nothing",
+          "prizeAmount": 0,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-1-4",
+          "label": "500 Bonus",
+          "color": "#533483",
+          "weight": 15,
+          "prizeType": "bonus",
+          "prizeAmount": 500,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-1-5",
+          "label": "1000 Coins",
+          "color": "#e5b13a",
+          "weight": 5,
+          "prizeType": "coins",
+          "prizeAmount": 1000,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-03-01T10:00:00.000Z",
+      "updatedAt": "2026-03-01T10:00:00.000Z"
+    },
+    {
+      "id": "wh-2",
+      "name": "VIP Wheel of Fortune",
+      "description": "Exclusive wheel for VIP members with higher-value prizes.",
+      "status": "active",
+      "maxSpinsPerUser": 3,
+      "spinCost": 500,
+      "backgroundColor": "#2d1b69",
+      "borderColor": "#f0c040",
+      "segments": [
+        {
+          "id": "ws-2-1",
+          "label": "10K Coins",
+          "color": "#f0c040",
+          "weight": 10,
+          "prizeType": "coins",
+          "prizeAmount": 10000,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-2-2",
+          "label": "50 Spins",
+          "color": "#8b5cf6",
+          "weight": 15,
+          "prizeType": "freeSpin",
+          "prizeAmount": 50,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-2-3",
+          "label": "5K Coins",
+          "color": "#ec4899",
+          "weight": 20,
+          "prizeType": "coins",
+          "prizeAmount": 5000,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-2-4",
+          "label": "25K Bonus",
+          "color": "#3b82f6",
+          "weight": 5,
+          "prizeType": "bonus",
+          "prizeAmount": 25000,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-2-5",
+          "label": "No Prize",
+          "color": "#374151",
+          "weight": 25,
+          "prizeType": "nothing",
+          "prizeAmount": 0,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-2-6",
+          "label": "1K Coins",
+          "color": "#10b981",
+          "weight": 25,
+          "prizeType": "coins",
+          "prizeAmount": 1000,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-03-05T11:00:00.000Z",
+      "updatedAt": "2026-03-05T11:00:00.000Z"
+    },
+    {
+      "id": "wh-3",
+      "name": "Weekend Bonus Wheel",
+      "description": "Available only on Saturdays and Sundays. Spin up to 5 times!",
+      "status": "inactive",
+      "maxSpinsPerUser": 5,
+      "spinCost": 200,
+      "backgroundColor": "#064e3b",
+      "borderColor": "#34d399",
+      "segments": [
+        {
+          "id": "ws-3-1",
+          "label": "2K Coins",
+          "color": "#34d399",
+          "weight": 25,
+          "prizeType": "coins",
+          "prizeAmount": 2000,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-3-2",
+          "label": "20 Spins",
+          "color": "#059669",
+          "weight": 20,
+          "prizeType": "freeSpin",
+          "prizeAmount": 20,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-3-3",
+          "label": "Miss",
+          "color": "#065f46",
+          "weight": 30,
+          "prizeType": "nothing",
+          "prizeAmount": 0,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-3-4",
+          "label": "Weekend Bonus",
+          "color": "#a7f3d0",
+          "weight": 25,
+          "prizeType": "bonus",
+          "prizeAmount": 3000,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-02-15T09:00:00.000Z",
+      "updatedAt": "2026-03-10T14:00:00.000Z"
+    },
+    {
+      "id": "wh-4",
+      "name": "New Player Welcome Wheel",
+      "description": "One-time free spin for new players on their first deposit.",
+      "status": "draft",
+      "maxSpinsPerUser": 1,
+      "spinCost": 0,
+      "backgroundColor": "#1e3a5f",
+      "borderColor": "#60a5fa",
+      "segments": [
+        {
+          "id": "ws-4-1",
+          "label": "Welcome 500",
+          "color": "#60a5fa",
+          "weight": 30,
+          "prizeType": "coins",
+          "prizeAmount": 500,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-4-2",
+          "label": "Bonus Pack",
+          "color": "#2563eb",
+          "weight": 20,
+          "prizeType": "bonus",
+          "prizeAmount": 1000,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-4-3",
+          "label": "10 Spins",
+          "color": "#1d4ed8",
+          "weight": 25,
+          "prizeType": "freeSpin",
+          "prizeAmount": 10,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-4-4",
+          "label": "Try Again",
+          "color": "#1e40af",
+          "weight": 25,
+          "prizeType": "nothing",
+          "prizeAmount": 0,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-03-20T10:00:00.000Z",
+      "updatedAt": "2026-03-20T10:00:00.000Z"
+    },
+    {
+      "id": "wh-5",
+      "name": "Jackpot Mega Wheel",
+      "description": "High-stakes wheel with massive prizes. Costs 2000 coins per spin.",
+      "status": "active",
+      "maxSpinsPerUser": 10,
+      "spinCost": 2000,
+      "backgroundColor": "#78350f",
+      "borderColor": "#fbbf24",
+      "segments": [
+        {
+          "id": "ws-5-1",
+          "label": "JACKPOT 100K",
+          "color": "#fbbf24",
+          "weight": 2,
+          "prizeType": "coins",
+          "prizeAmount": 100000,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-5-2",
+          "label": "50K Coins",
+          "color": "#f59e0b",
+          "weight": 5,
+          "prizeType": "coins",
+          "prizeAmount": 50000,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-5-3",
+          "label": "10K Coins",
+          "color": "#d97706",
+          "weight": 13,
+          "prizeType": "coins",
+          "prizeAmount": 10000,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-5-4",
+          "label": "5K Bonus",
+          "color": "#b45309",
+          "weight": 20,
+          "prizeType": "bonus",
+          "prizeAmount": 5000,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-5-5",
+          "label": "200 Spins",
+          "color": "#92400e",
+          "weight": 10,
+          "prizeType": "freeSpin",
+          "prizeAmount": 200,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-5-6",
+          "label": "No Prize",
+          "color": "#78350f",
+          "weight": 50,
+          "prizeType": "nothing",
+          "prizeAmount": 0,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-03-10T10:00:00.000Z",
+      "updatedAt": "2026-03-10T10:00:00.000Z"
+    },
+    {
+      "id": "wh-6",
+      "name": "Seasonal Spring Wheel",
+      "description": "Spring-themed wheel available through April. Refresh prizes monthly.",
+      "status": "draft",
+      "maxSpinsPerUser": 2,
+      "spinCost": 100,
+      "backgroundColor": "#134e4a",
+      "borderColor": "#5eead4",
+      "segments": [
+        {
+          "id": "ws-6-1",
+          "label": "Spring Coins",
+          "color": "#5eead4",
+          "weight": 35,
+          "prizeType": "coins",
+          "prizeAmount": 750,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-6-2",
+          "label": "Petal Spins",
+          "color": "#2dd4bf",
+          "weight": 30,
+          "prizeType": "freeSpin",
+          "prizeAmount": 15,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-6-3",
+          "label": "Spring Bonus",
+          "color": "#14b8a6",
+          "weight": 20,
+          "prizeType": "bonus",
+          "prizeAmount": 2000,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-6-4",
+          "label": "No Luck",
+          "color": "#0f766e",
+          "weight": 15,
+          "prizeType": "nothing",
+          "prizeAmount": 0,
+          "imageUrl": ""
+        }
+      ],
+      "createdAt": "2026-03-25T10:00:00.000Z",
+      "updatedAt": "2026-03-25T10:00:00.000Z"
+    },
+    {
+      "name": "Test name for wheel",
+      "description": "test",
+      "status": "draft",
+      "segments": [
+        {
+          "id": "ws-1774700981241-0",
+          "label": "Test segment 1",
+          "color": "#e94560",
+          "weight": 40,
+          "prizeType": "coins",
+          "prizeAmount": 100,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-1774700981241-1",
+          "label": "Test segment 2",
+          "color": "#21c1df",
+          "weight": 10,
+          "prizeType": "coins",
+          "prizeAmount": 100,
+          "imageUrl": ""
+        },
+        {
+          "id": "ws-1774700981241-2",
+          "label": "Test segment 3",
+          "color": "#9d2c17",
+          "weight": 50,
+          "prizeType": "coins",
+          "prizeAmount": 100,
+          "imageUrl": ""
+        }
+      ],
+      "maxSpinsPerUser": 1,
+      "spinCost": 2,
+      "backgroundColor": "#1a1a2e",
+      "borderColor": "#e94560",
+      "createdAt": "2026-03-28T12:29:41.241Z",
+      "updatedAt": "2026-03-28T12:29:52.354Z",
+      "id": "JFHraD6"
+    }
+  ]
+}
